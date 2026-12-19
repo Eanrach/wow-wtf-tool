@@ -1,0 +1,31 @@
+# Rust build output
+/target/
+**/*.rs.bk
+
+# Project-local offline Cargo mirror/cache used only while building in this workspace
+/.cargo-home/
+
+# Local logs and generated diagnostic files
+*.log
+localize*.log
+readme-translate.log
+check.log
+test*.log
+release-build.log
+release-cli.log
+
+# Python developer-script caches
+__pycache__/
+*.py[cod]
+
+# Machine-translation caches are disposable; locales/*.json and src/i18n_data.rs are checked in
+/tools/translation_cache.json
+/tools/readme_translation_cache.json
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Final portable executables in dist/ are intentionally NOT ignored.

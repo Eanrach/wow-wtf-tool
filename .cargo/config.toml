@@ -1,0 +1,8 @@
+[source.crates-io]
+replace-with = "loopback-mirror"
+
+[source.loopback-mirror]
+registry = "sparse+http://127.0.0.1:8123/index/"
+
+[net]
+git-fetch-with-cli = true
